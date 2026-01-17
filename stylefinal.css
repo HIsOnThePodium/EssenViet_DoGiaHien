@@ -369,6 +369,11 @@ p {
   display: none;
 }
 
+.map_content_img:has(img:not([src])),
+.map_content_img:has(img[src=""]) {
+  display: none;
+}
+
 .map_content_child p {
   width: 100%;
 }
